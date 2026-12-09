@@ -1,0 +1,10 @@
+{
+  "title": "Nubird",
+  "version": "1.1.0",
+  "description": "Pagina web para presentar proyectos de desarrolo web.",
+  "url": "https://github.com/Ferkomb/nubird",
+  "author": {
+    "name": "Fernando Méndez",
+    "email": "menballfer@example.com"
+  }
+}

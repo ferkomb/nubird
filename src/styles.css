@@ -1,0 +1,162 @@
+:root {
+  /* Root Fonts */
+  --font-body: "Fira Code", sans-serif;
+
+  /* Root Color */
+  --primary: #b8a8e0;
+  --accent: #5a90e0;
+  --background: #12121f;
+  --text: #e8e4f5;
+  --card: rgba(184, 168, 224, 0.05);
+  --border: rgba(90, 144, 224, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  line-height: 1.6;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Site Styleshet */
+.header {
+  padding: 1rem 0;
+  border-bottom: solid thin var(--border);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.navbar a {
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--accent);
+  }
+}
+
+.hero h1 {
+  font-family: var(--font-accent);
+  color: var(--primary);
+  margin-bottom: 2rem;
+}
+
+.hero p {
+  max-width: 650px;
+  opacity: 0.85;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  color: var(--background);
+  background-color: var(--primary);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--accent);
+  border: solid thin var(--accent);
+
+  &:hover {
+    background-color: var(--accent);
+    color: white;
+  }
+}
+
+section {
+  padding-block-start: 4rem;
+  padding-block-end: 4rem;
+}
+
+h2,
+h3 {
+  color: var(--primary);
+  margin-bottom: 2rem;
+  border-bottom: solid thin var(--border);
+  padding-block-end: 0.5rem;
+  font-weight: 500;
+}
+
+p {
+  margin-bottom: 2rem;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.75rem;
+}
+
+.card {
+  background-color: var(--card);
+  border: solid thin var(--border);
+  overflow: hidden;
+
+  &:hover {
+    border: solid thin var(--primary);
+  }
+}
+
+.card-img {
+  height: 180px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: var(--background);
+}
+
+.card-body {
+  padding: 1.5em;
+}
+
+.card-body h3 {
+  color: var(--accent);
+}
+
+.card-body p {
+  font-size: 0.95rem;
+  opacity: 0.75;
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.footer {
+  padding: 1rem 0;
+  text-align: center;
+}

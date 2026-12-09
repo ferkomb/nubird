@@ -1,24 +1,18 @@
 {
-  "name": "nutrio",
+  "name": "nubird-1.1.0",
   "version": "1.0.0",
-  "main": ".eleventy.js",
+  "description": "Página web que contiene publicaciones del proceso de proyectos web personales",
+  "main": "eleventy.config.js",
   "scripts": {
-    "install": "npm install @11ty/eleventy --save-dev",
     "start": "npx @11ty/eleventy --serve",
-    "clean": "rm -rf docs",
-    "deploy": "npx @11ty/eleventy --pathprefix=/",
-    "deploy-subdomain": "npx @11ty/eleventy --pathprefix=/nutrio/"
+    "build": "npx @11ty/eleventy"
   },
-  "keywords": [
-    "11ty",
-    "eleventy",
-    "github pages",
-    "fmbll"
-  ],
+  "keywords": [],
   "author": "Fernando Méndez",
   "license": "MIT",
-  "description": "Creando un mundo lleno de paz y tranquilidad.",
-  "devDependencies": {
-    "@11ty/eleventy": "^2.0.1"
+  "type": "module",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "luxon": "^3.7.2"
   }
 }

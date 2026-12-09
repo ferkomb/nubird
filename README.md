@@ -1,5 +1,5 @@
-# Nutrio Site
+# Nubird - Sitio web personal
 
-¡Hola!, 🖐🏻 el sitio es basado en hechos reales.
+Bienvenido a **Nubird** , sitio web personal donde presento proyectos de desarrollo web y temas friki.
 
-![Nutrio - Captur](screenshot.png)
+![Nubir - Sitio web personal](cap-nubird-v1.1.0-beta.png)

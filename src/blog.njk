@@ -1,0 +1,44 @@
+---
+layout: base.njk
+title: Blog
+---
+
+<section class="blog">
+  <div class="container">
+    <h2>📝 Mi Blog</h2>
+    <p>Pensamientos, tutoriales y reflexiones.</p>
+    <div class="post">
+      {% if collections.blog %}
+        <span>Esta todo bien 👍🏻</span>
+
+        {% for post in collections.blog %}
+          <article class="card">
+            <div class="card-body">
+              <h3>{{ post.data.title }}</h3>
+              <small>Fecha: {{ post.date | postDate }}</small>
+              <p>{{ post.data.description }}</p>
+              <a href="{{ post.url }}" class="btn btn-primary">Leer más</a>
+            </div>
+          </article>
+        {% endfor %}
+        
+        {% else  %}
+        
+        <span>Todavia no hay publicaciones</span>
+      
+      {% endif %}
+      {# 
+      {% for post in collections.blog %}
+        <article class="card">
+          <div class="card-body">
+            <h3>{{ post.data.title }}</h3>
+            <small>Fecha: {{ post.date | postDate }}</small>
+            <p>{{ post.data.description }}</p>
+            <a href="{{ post.url }}" class="btn btn-primary">Leer más</a>
+          </div>
+        </article>
+      {% endfor %}
+      #}
+    </div>
+  </div>    
+</section>

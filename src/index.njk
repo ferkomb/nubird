@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Inicio
+---
+{% include "hero.njk" %}
+
+<section>
+  <div class="container">
+
+    <h2>🚀 Proyectos</h2>
+    <p>Una pequeña selección de mis trabajos recientes. Haz clic en cualquiera para ver más detalles.</p>
+    
+    <div class="projects">
+      {% if projecsts %}
+        <span>Todo bien 👍🏻</span>
+        {% else %}
+        <span>No existe proyectos por el momento 😒</span>
+      {% endif %}
+    </div>
+
+  </div>
+</section>
